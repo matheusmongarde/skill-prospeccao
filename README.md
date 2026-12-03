@@ -18,7 +18,7 @@ Funciona para **qualquer produto ou serviço** (SaaS, software sob medida, agên
 | `01` | [01-prospeccao-fria](skills/01-prospeccao-fria/SKILL.md) | Mapeamento de lacuna real, priorização de fila (A/B/C) e primeira abordagem sem pitch por canal (WhatsApp, LinkedIn, E-mail, Direct) |
 | `02` | [02-pesquisa-de-lead](skills/02-pesquisa-de-lead/SKILL.md) | Dossiê público em 5 minutos antes de abordar, sinais de momento (triggers), mapeamento de decisor e regra anti-achismo |
 | `03` | [03-negociacao-whatsapp](skills/03-negociacao-whatsapp/SKILL.md) | Condução consultiva em 5 etapas (Entrega de Valor, Diagnóstico NEPQ, Visualização, Empilhamento de Valor e Fechamento com Reversão de Risco) |
-| `04` | [04-quebra-de-objecoes](skills/04-quebra-de-objecoes/SKILL.md) | Filtro entre dúvida real e "não" definitivo + Fórmula C.D.D. aplicada a 12 objeções reais de venda |
+| `04` | [04-quebra-de-objecoes](skills/04-quebra-de-objecoes/SKILL.md) | Filtro entre dúvida real e "não" definitivo + Fórmula C.D.D. aplicada a 14 objeções reais de venda |
 | `05` | [05-follow-up-e-reconquista](skills/05-follow-up-e-reconquista/SKILL.md) | Cadência multi-canal de 3 toques sem parecer cobrança, trava de 30 dias e protocolo de reconquista (60 a 90+ dias) |
 | `06` | [06-lista-negra-e-governanca](skills/06-lista-negra-e-governanca/SKILL.md) | **Ordem direta ao agente:** Lista Negra de Jargões (35+ termos banidos), Lista Negra de Contatos (opt-out definitivo), filtro de bots e autópsia pós-perda |
 | `07` | [07-psicologia-por-perfil](skills/07-psicologia-por-perfil/SKILL.md) | Comportamento avançado por perfil: usuário final (pessoas idosas/leigas e sites complicados) + decisor (engenheiro, arquiteto, designer, psicólogo, médico, advogado, gestor) |
@@ -44,7 +44,7 @@ Nenhuma skill pronta substitui o campo de batalha. **Este repositório é um nor
 
 Cada mercado, ticket e região responde de um jeito. O que separa quem fecha venda de quem só dispara mensagem é o **ciclo contínuo de melhoria**:
 
-1. **Rode com o norte inicial:** comece seguindo as 7 skills para não errar o básico (zero venda na 1ª mensagem, zero jargão, respeito à lista negra).
+1. **Rode com o norte inicial:** comece seguindo as 8 skills para não errar o básico (zero venda na 1ª mensagem, zero jargão, respeito à lista negra).
 2. **Meça onde a conversa trava:** a cada 10 a 20 abordagens, olhe o histórico real e identifique o gargalo (ninguém respondeu à abertura? travaram depois do preço? sumiram após a prévia?).
 3. **Faça a autópsia de cada perda:** anote qual frase sua gerou silêncio ou objeção e qual perfil de cliente reagiu melhor (use o checklist da skill `06` e o mapa da skill `07`).
 4. **Atualize a própria skill:** reescreva as aberturas, troque perguntas fracas por perguntas que geraram resposta e adicione novas objeções reais que aparecerem no seu nicho.
