@@ -1,6 +1,6 @@
 ---
 name: 07-psicologia-por-perfil
-description: Mapeamento comportamental avançado para adaptar abordagem, diagnóstico, linguagem, prova e fechamento ao perfil exato de quem compra (engenheiro, arquiteto, designer, psicólogo, médico, advogado, gestor prático) e de quem usa na ponta (ex: pessoas idosas, público leigo ou apressado). Use antes de abordar qualquer lead ou montar proposta.
+description: "Mapeamento comportamental avançado para adaptar abordagem, diagnóstico, linguagem, prova e fechamento ao perfil exato de quem compra (engenheiro, arquiteto, designer, psicólogo, médico, advogado, gestor prático) e de quem usa na ponta (ex: pessoas idosas, público leigo ou apressado). Use antes de abordar qualquer lead ou montar proposta."
 ---
 
 # 07. Psicologia de Compra e Comportamento por Perfil
