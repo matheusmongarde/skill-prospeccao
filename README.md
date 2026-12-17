@@ -3,7 +3,7 @@
 # Skill Prospecção & Vendas (Multi-Canal)
 
 > **O preço deste repositório é simples:**
-> Siga o meu X pessoal **[@mongarde_](https://x.com/mongarde_)** e cadastre o seu projeto no ranking do **[mamaevireidev.com.br](https://mamaevireidev.com.br)**.
+> Siga o meu X pessoal **[@mongarde](https://x.com/mongarde)** e cadastre o seu projeto no ranking do **[mamaevireidev.com.br](https://mamaevireidev.com.br)**.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
